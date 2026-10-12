@@ -24,6 +24,6 @@ Corresponding device trees:
 - [zynq-m2k-revd.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-m2k-revd.dts)
 - [zynq-m2k-reve.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-m2k-reve.dts)
 - [zynq-m2k-revf.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-m2k-revf.dts)
-- [zynq-m2k.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-m2k.dts)
+- [zynq-m2k-reva.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-m2k-reva.dts)
 - [zynq-zed-adv7511-m2k-revb.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-zed-adv7511-m2k-revb.dts)
 - [zynq-zed-adv7511-m2k-revc.dts](https://github.com/analogdevicesinc/linux/blob/main/arch/arm/boot/dts/xilinx/zynq-zed-adv7511-m2k-revc.dts)

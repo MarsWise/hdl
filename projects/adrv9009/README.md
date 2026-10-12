@@ -1,7 +1,7 @@
 # ADRV9009 HDL Project
 
 - Evaluation board product page: [EVAL-ADRV9008-9009](https://www.analog.com/eval-adrv9008-9009)
-- System documentation: https://analogdevicesinc.github.io/documentation/eval/user-guide/transceiver/adrv9009/index.html
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-adrv9009/
 - HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/adrv9009/index.html
 - Transceiver configuration support for Xilinx carriers (xcvr_wizard): https://analogdevicesinc.github.io/hdl/library/jesd204/xgt_wizard/index.html
 - Evaluation board VADJ range: 1.8V - 2.5V

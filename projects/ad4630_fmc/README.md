@@ -3,7 +3,7 @@
 - Evaluation board product page:
   - [EVAL-AD4030-24FMCZ](https://www.analog.com/eval-ad4030-24)
   - [EVAL-AD4630-16FMCZ](https://www.analog.com/eval-ad4630-16)
-  - [EVAL-AD4630-20FMCZ](https://www.analog.com/eval-ad4630-20)
+  - [EVAL-AD4630-20FMCZ](https://www.analog.com/EVAL-AD4630-20FMCZ)
   - [EVAL-AD4630-24FMCZ](https://www.analog.com/eval-ad4630-24)
   - [EVAL-ADAQ4216-FMCZ](https://www.analog.com/eval-adaq4216-fmcz)
   - [EVAL-ADAQ4224-FMCZ](https://www.analog.com/eval-adaq4224-fmcz)

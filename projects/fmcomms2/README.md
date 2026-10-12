@@ -4,9 +4,9 @@ Here are some pointers to help you:
 
 - Evaluation boards product page:
   - [EVAL-AD-FMCOMMS2](https://www.analog.com/eval-ad-fmcomms2) (uses AD9361)
-  - [EVAL-AD-FMCOMMS3](https://www.analog.com/eval-ad-fmcomms3) (uses AD9361)
-  - [EVAL-AD-FMCOMMS4](https://www.analog.com/eval-ad-fmcomms4) (uses AD9364)
-- System documentation: https://wiki.analog.com/resources/eval/user-guides/ad-fmcomms2-ebz
+  - [EVAL-AD-FMCOMMS3](https://www.analog.com/AD-FMCOMMS3-EBZ) (uses AD9361)
+  - [EVAL-AD-FMCOMMS4](https://www.analog.com/AD-FMCOMMS4-EBZ) (uses AD9364)
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/fmcomms2/
 - HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/fmcomms2/index.html
 - Evaluation boards VADJ range: 1.8V - 2.5V
 

@@ -1,7 +1,7 @@
 # AD916X-FMC HDL Project
 
 - Evaluation board product page: [EVAL-AD916X-FMCZ](https://www.analog.com/eval-ad916x)
-- System documentation: to be added
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad916x/
 - HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad916x_fmc/index.html
 - Evaluation board VADJ range: 1.2V - 1.8V
 

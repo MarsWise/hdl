@@ -9,7 +9,7 @@
 
 | Part name                              | Description                                                  |
 |----------------------------------------|--------------------------------------------------------------|
-| [AD9361](https://www.analog.com/ad9361 | RF Agile 2 × 2 Transceiver with integrated 12-bit DACs and ADCs |
+| [AD9361](https://www.analog.com/ad9361) | RF Agile 2 × 2 Transceiver with integrated 12-bit DACs and ADCs |
 
 ## Building the project
 

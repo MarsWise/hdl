@@ -1,9 +1,9 @@
 # AD7124-ASDZ HDL Project
 
-- Evaluation boards product page: 
+- Evaluation boards product page:
   - [EVAL-AD7124-4](https://www.analog.com/eval-ad7124-4)
   - [EVAL-AD7124-8](https://www.analog.com/eval-ad7124-8)
-- System documentation: https://wiki.analog.com/resources/eval/user-guides/ad7124-x
+- System documentation: https://developer.analog.com/docs/no-os/projects/adc/ad7124-4sdz.html
 - HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/ad7124_asdz/index.html
 - Evaluation board VADJ: 3.3V
 
@@ -11,8 +11,8 @@
 
 | Part name                                  | Description                                                  |
 |--------------------------------------------|--------------------------------------------------------------|
-| [AD7124-4](https://www.analog.com/ad7124-4 | 4-Channel, Low Noise, Low Power, 24-Bit, Sigma-Delta ADC with PGA and Reference |
-| [AD7124-8](https://www.analog.com/ad7124-8 | 8-Channel, Low Noise, Low Power, 24-Bit, Sigma-Delta ADC with PGA and Reference |
+| [AD7124-4](https://www.analog.com/ad7124-4) | 4-Channel, Low Noise, Low Power, 24-Bit, Sigma-Delta ADC with PGA and Reference |
+| [AD7124-8](https://www.analog.com/ad7124-8) | 8-Channel, Low Noise, Low Power, 24-Bit, Sigma-Delta ADC with PGA and Reference |
 
 ## Building the project
 

@@ -3,7 +3,7 @@
 - Evaluation boards product page:
   - [EVAL-AD7768-1-EVB](https://www.analog.com/eval-ad7768-1)
   - [EVAL-ADAQ7768-1](https://www.analog.com/eval-adaq7768-1)
-- System documentation: https://wiki.analog.com/resources/eval/user-guides/ad7768-1
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/ad7768-1-evb/
 - HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad77681evb/index.html
 - Evaluation board VADJ range: 1.2V - 3.3V
 

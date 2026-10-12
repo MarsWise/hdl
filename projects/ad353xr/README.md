@@ -4,8 +4,8 @@
   - [EVAL-AD3530R](https://www.analog.com/eval-ad3530r)
   - [EVAL-AD3531R](https://www.analog.com/eval-ad3531r)
   - [EVAL-AD3532R](https://www.analog.com/eval-ad3532r)
-  - [EVAL-AD3532R](https://www.analog.com/eval-ad3536r)
-- System documentation: https://wiki.analog.com/resources/eval/user-guides/ad353xr
+  - [EVAL-AD3536R](https://www.analog.com/eval-ad3536r)
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad353XR/
 - HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/ad353xr/index.html
 - Evaluation board VADJ range: 2.7V - 5.5V
 

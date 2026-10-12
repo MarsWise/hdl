@@ -3,7 +3,7 @@
 - Evaluation boards product pages:
   - [EVAL-AD400x-FMCZ](https://www.analog.com/eval-ad400x-fmcz) (with-FMC)
   - [EVAL-ADAQ40xx](https://www.analog.com/eval-adaq40xx) (with PMOD)
-- System documentation: https://wiki.analog.com/resources/eval/10-lead-pulsar-adc-evaluation-board
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/pulsar_adc/
 - HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/pulsar_adc/index.html
 - Evaluation board VIO: 3.3V
 

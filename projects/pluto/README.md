@@ -9,7 +9,7 @@
 
 | Part name                                      | Description                                                  |
 |------------------------------------------------|--------------------------------------------------------------|
-| [AD9363](https://www.analog.com/ad9363)        | Radio frequency (RF) 2 × 2 transceiver with integrated 12-bit DACs and ADCs |                                        |
+| [AD9363](https://www.analog.com/ad9363)        | Radio frequency (RF) 2 × 2 transceiver with integrated 12-bit DACs and ADCs |
 
 ## Building the project
 

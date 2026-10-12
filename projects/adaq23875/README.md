@@ -4,7 +4,7 @@
   - [EVAL-ADAQ23878](https://analog.com/eval-adaq23878)
   - [EVAL-ADAQ23876](https://analog.com/eval-adaq23876)
   - [EVAL-ADAQ23875](https://analog.com/eval-adaq23875)
-- System documentation: TO BE ADDED 
+- System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/adaq2387x/
 - HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/adaq23875/index.html
 - Evaluation board VADJ: 2.5V
 
