@@ -6,7 +6,7 @@
   - [EVAL-AD3532R](https://www.analog.com/eval-ad3532r)
   - [EVAL-AD3536R](https://www.analog.com/eval-ad3536r)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad353XR/
-- HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/ad353xr/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad353xr/
 - Evaluation board VADJ range: 2.7V - 5.5V
 
 ## Supported parts

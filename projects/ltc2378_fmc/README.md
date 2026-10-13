@@ -2,7 +2,7 @@
 
 - Evaluation board product page: TO BE ADDED
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ltc23xx/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ltc2378_fmc/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ltc2378_fmc/
 - Evaluation board VADJ: 2.5V
 
 ## Supported parts

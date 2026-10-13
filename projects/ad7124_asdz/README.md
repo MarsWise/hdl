@@ -4,7 +4,7 @@
   - [EVAL-AD7124-4](https://www.analog.com/eval-ad7124-4)
   - [EVAL-AD7124-8](https://www.analog.com/eval-ad7124-8)
 - System documentation: https://developer.analog.com/docs/no-os/projects/adc/ad7124-4sdz.html
-- HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/ad7124_asdz/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad7124_asdz/
 - Evaluation board VADJ: 3.3V
 
 ## Supported parts

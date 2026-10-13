@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [ADRV9009-ZU11EG](https://www.analog.com/adrv9009-zu11eg)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/adrv9009-zu11eg/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/adrv9009zu11eg/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/adrv9009zu11eg/
 - Evaluation board VADJ: 1.8V
 
 ## Supported parts

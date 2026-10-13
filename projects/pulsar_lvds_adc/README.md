@@ -6,7 +6,7 @@
   - [EVAL-AD7960](https://www.analog.com/eval-ad7960)
   - [EVAL-AD7961](https://www.analog.com/eval-ad7961)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/pulsar-lvds-adc/
-- HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/pulsar_lvds_adc/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/pulsar_lvds_adc/
 - Evaluation boards VADJ: 2.5V
 
 ## Supported parts

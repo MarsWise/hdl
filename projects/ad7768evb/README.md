@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [EVAL-AD7768](https://www.analog.com/eval-ad7768)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad7768-evb/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad7768evb/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad7768evb/
 - Evaluation board VADJ: 3.3V
 
 ## Supported parts

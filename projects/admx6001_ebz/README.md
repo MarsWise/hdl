@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [EVAL-ADMX6001-EBZ](https://www.analog.com/ADMX6001-EBZ)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/admx6001_ebz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/admx6001_ebz/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/admx6001_ebz/
 - Evaluation board VADJ: 1.8V
 
 ## Supported parts

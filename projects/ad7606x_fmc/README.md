@@ -9,7 +9,7 @@
   - [EVAL-AD7608](https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7608.html)
   - [EVAL-AD7609](https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7609.html)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad7606x/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad7606x_fmc/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad7606x_fmc/
 - Evaluation board VADJ range: 1.2V - 3.3V
 
 ## Supported parts

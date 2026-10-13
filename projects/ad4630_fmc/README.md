@@ -9,7 +9,7 @@
   - [EVAL-ADAQ4224-FMCZ](https://www.analog.com/eval-adaq4224-fmcz)
   - [EV-ISO-4224-FMCZ](https://www.analog.com/ev-iso-4224-fmcz)
 - System documentation: TO BE ADDED
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad4630_fmc/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad4630_fmc/
 - Evaluation board VADJ range: 1.2V - 3.3V
 
 ## Supported parts

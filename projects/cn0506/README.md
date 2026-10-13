@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [EVAL-CN0506](https://www.analog.com/cn0506)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-cn0506-fmcz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/cn0506/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/cn0506/
 - Evaluation board VADJ range: 1.8V - 3.3V
 
 ## Supported parts

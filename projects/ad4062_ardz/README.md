@@ -3,7 +3,7 @@
 - Evaluation board product page:
   - [EVAL-AD4060/EVAL-AD4062](https://www.analog.com/eval-ad4060-eval-ad4062)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/ad4062-ardz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad4062_ardz/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad4062_ardz/
 - Evaluation board VIO: 3.3V
 
 ## Supported parts

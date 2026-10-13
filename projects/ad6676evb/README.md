@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [EVAL-AD6676](https://www.analog.com/eval-AD6676)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad6676/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad6676evb/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad6676evb/
 - Evaluation board VADJ: 2.5V
 
 ## Supported parts

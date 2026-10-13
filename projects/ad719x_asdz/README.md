@@ -10,7 +10,7 @@
   - [EVAL-AD4130-8](https://www.analog.com/eval-ad4130-8)
   - [EVAL-AD4129-8](https://www.analog.com/eval-ad4129-8)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/eval-ad719x/
-- HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/ad719x_asdz/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad719x_asdz/
 - Evaluation board VIO: 3.3V
 
 ## Supported parts

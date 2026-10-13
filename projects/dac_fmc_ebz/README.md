@@ -8,7 +8,7 @@
   - [EVAL-AD9154](https://www.analog.com/eval-AD9154)
   - [EVAL-AD917x](https://www.analog.com/eval-AD9172)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/dac-fmc-ebz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/dac_fmc_ebz/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/dac_fmc_ebz/
 - Evaluation board VADJ range: 1.8V - 2.5V
 
 ## Supported parts

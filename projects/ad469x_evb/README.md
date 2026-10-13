@@ -4,7 +4,7 @@
    - [EVAL-AD4692](https://www.analog.com/eval-ad4692-ardz)
    - [EVAL-AD4696](https://www.analog.com/eval-ad4696)
 - System documentation: https://developer.analog.com/docs/hdl/projects/ad469x_evb/index.html
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/ad469x_evb/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/ad469x_evb/
 - Evaluation board VADJ range for EVAL-AD4696: 1.2V - 1.8V
 - Evaluation board VIO for EVAL-AD4692: 3.3V
 

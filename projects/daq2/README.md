@@ -2,8 +2,8 @@
 
 - Evaluation board product page: [EVAL-AD-FMCDAQ2-EBZ](https://www.analog.com/eval-ad-fmcdaq2-ebz)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-fmcdaq2-ebz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/daq2/index.html
-- Transceiver configuration support for Xilinx carriers (xcvr_wizard): https://analogdevicesinc.github.io/hdl/library/jesd204/xgt_wizard/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/daq2/
+- Transceiver configuration support for Xilinx carriers (xcvr_wizard): https://developer.analog.com/docs/hdl/library/jesd204/xgt_wizard/
 - Evaluation board VADJ range: 1.8V - 2.5V
 
 ## Supported parts

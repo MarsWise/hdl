@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [ARRADIO](https://www.terasic.com.tw/cgi-bin/page/archive.pl?No=946)
 - System documentation: https://wiki.analog.com/resources/eval/user-guides/arradio
-- HDL project documentation: http://analogdevicesinc.github.io/hdl/projects/arradio/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/arradio/
 - Evaluation board VADJ: 2.5V
 
 ## Supported parts

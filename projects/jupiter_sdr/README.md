@@ -2,7 +2,7 @@
 
 - Evaluation board product page: [AD-JUPITER-EBZ](https://www.analog.com/ad-jupiter-ebz)
 - System documentation: https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-jupiter-ebz/
-- HDL project documentation: https://analogdevicesinc.github.io/hdl/projects/jupiter_sdr/index.html
+- HDL project documentation: https://developer.analog.com/docs/hdl/projects/jupiter_sdr/
 
 ## Supported parts
 
